@@ -1,14 +1,14 @@
-# Hi, I'm Jason King! 👋
+# Hi, I'm Jason King!
 
-### 👨💻 Software Engineering Student @ Mississippi State University
-I am a security-conscious Software Engineering student focused on building robust backend systems and efficient command-line tools. I enjoy mastering the fundamentals of C++ and Python while exploring modern development workflows.
+### Software Engineering Student @ Mississippi State University
+I am a Software Engineering student focused on building fun applications and efficient command-line tools. I enjoy mastering the fundamentals of C++ and Python while exploring modern development workflows.
 
 ---
 
 ### 🚀 Technical Skills
-- **Languages:** Python, C++, SQL (SQLite3), HTML
-- **Tools:** Git/GitHub, Neovim/Vim, Pytest, Linux (Ubuntu/WSL2)
-- **Interests:** Backend Development, Relational Databases, Security-First Programming
+- **Languages:** Python, C++, SQL (SQLite3), HTML, Powershell
+- **Tools:** Git/GitHub, Neovim/Vim, Pytest, Windows, Linux (Ubuntu/WSL2)
+- **Interests:** Backend Development, Relational Databases, System Configuration
 
 ---
 
