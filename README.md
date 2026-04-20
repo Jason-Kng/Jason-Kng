@@ -6,9 +6,9 @@ I am a Software Engineering student focused on building fun applications and eff
 ---
 
 ### 🚀 Technical Skills
-- **Languages:** Python, C++, SQL (SQLite3), HTML, Powershell
-- **Tools:** Git/GitHub, Neovim/Vim, Pytest, Windows, Linux (Ubuntu/WSL2)
-- **Interests:** Backend Development, Relational Databases, System Configuration
+- **Languages:** Python, C++, SQL (SQLite3)
+- **Tools:** Git/GitHub, Neovim/Vim, Pytest, Windows, Linux (Ubuntu/WSL2), Powershell
+- **Interests:** Backend Development, Tooling, System Configuration
 
 ---
 
