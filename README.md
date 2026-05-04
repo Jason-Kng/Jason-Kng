@@ -14,17 +14,18 @@ I am a Software Engineering student focused on building fun applications and eff
 
 ### 🛠️ Featured Projects
 
-#### [Vinyl Database Manager](https://github.com/Jason-Kng/your-repo-link)
-A Python-based CLI application that uses SQLite3 to manage and query a personal music collection.
+#### [Vinyl Database Manager](https://github.com/Jason-Kng/Side-B)
+A Golang-based CLI application that uses SQLite3 to manage and query a personal music collection.
 - Implemented CRUD operations and custom SQL queries.
 - Focused on persistent data storage and clean CLI logic.
+- Uses Bubble tea and Lipgloss for the Terminal User Interface.
 
-#### [Conway's Game of Life](https://github.com/Jason-Kng/your-repo-link)
+#### [Conway's Game of Life](https://github.com/Jason-Kng/The-Game-of-Life-in-Python)
 A terminal-based simulation of cellular automata.
 - Built with Python using 2D arrays.
 - Implemented algorithmic logic to handle real-time state changes.
 
-#### [ASCII Art Script](https://github.com/Jason-Kng/your-repo-link)
+#### [ASCII Art Script](https://github.com/Jason-Kng/ASCII-Art-python)
 An image processing tool that converts photos into ASCII character representations.
 - Uses the Pillow (PIL) library for brightness mapping.
 
