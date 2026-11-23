@@ -73,7 +73,6 @@ An interactive TUI for managing a personal music collection.
 
 ## 📈 GitHub Stats
 
-![Jason's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jason-Kng&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jason-Kng&layout=compact&theme=tokyonight)
 
 ---
